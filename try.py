@@ -24,7 +24,7 @@ print(1/2)
 x=100
 Solution = x+2
 print(Solution)
-x=10
+x=1000
 y=100
 if x >y:
 	print(x, "is greater than", y)
